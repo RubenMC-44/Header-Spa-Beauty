@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GlowQueen – Spa &amp; Beauty</title>
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Compiled stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- ================================================================
+         HEADER / NAVBAR
+    ================================================================= -->
+    <header class="site-header">
+      <nav class="navbar" aria-label="Navegación principal">
+
+        <!-- Logo -->
+        <a href="#" class="navbar__logo" aria-label="GlowQueen – inicio">
+          Glow<span>Queen</span>
+        </a>
+
+        <!-- Primary navigation -->
+        <ul class="navbar__menu" role="list">
+          <li>
+            <a href="#" class="navbar__link navbar__link--active" aria-current="page">Inicio</a>
+          </li>
+          <li>
+            <a href="#" class="navbar__link">Nosotros</a>
+          </li>
+          <li>
+            <a href="#" class="navbar__link">Servicios</a>
+          </li>
+          <li>
+            <a href="#" class="navbar__link">Instalaciones</a>
+          </li>
+          <li class="navbar__item--dropdown">
+            <a href="#" class="navbar__link" aria-haspopup="true" aria-expanded="false">
+              Más
+              <!-- Chevron down -->
+              <svg
+                class="navbar__chevron"
+                width="12"
+                height="8"
+                viewBox="0 0 12 8"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M1 1.5L6 6.5L11 1.5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Action items -->
+        <div class="navbar__actions">
+
+          <!-- Search -->
+          <button class="navbar__icon-btn" type="button" aria-label="Buscar">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="8.5" cy="8.5" r="6" stroke="#555" stroke-width="1.6" />
+              <path d="M13 13L18.5 18.5" stroke="#555" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </button>
+
+          <!-- Cart -->
+          <button class="navbar__icon-btn" type="button" aria-label="Carrito de la compra">
+            <svg width="20" height="20" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+              <path
+                d="M2 2.5H4.8L7 14.5H17.2L19.5 5.5H6"
+                stroke="#555"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <circle cx="9" cy="18" r="1.4" fill="#555" />
+              <circle cx="15.5" cy="18" r="1.4" fill="#555" />
+            </svg>
+          </button>
+
+          <a href="#" class="navbar__signin">Iniciar sesión</a>
+          <a href="#" class="navbar__signup">Registrarse</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ================================================================
+         MAIN CONTENT
+    ================================================================= -->
+    <main>
+      <section class="hero" aria-labelledby="hero-heading">
+
+        <!-- ── Left column ─────────────────────────────────────────── -->
+        <div class="hero__left">
+
+          <!-- Headline + CTA -->
+          <div class="hero__content">
+            <h1 class="hero__title" id="hero-heading">
+              Recupera la belleza<br />
+              y el resplandor de tu piel
+            </h1>
+            <p class="hero__subtitle">
+              Te ofrecemos diversos tratamientos de cabeza a pies con los<br />
+              mejores productos, tecnología avanzada y precios accesibles
+            </p>
+
+            <div class="hero__cta">
+              <!-- Book Now button -->
+              <a href="#" class="btn btn--book">Reservar ahora</a>
+
+              <!-- Watch Video button -->
+              <button class="btn btn--video" type="button" aria-label="Ver nuestro vídeo promocional">
+                <span class="btn__play" aria-hidden="true">
+                  <!-- Play triangle -->
+                  <svg width="13" height="15" viewBox="0 0 13 15" fill="none">
+                    <path
+                      d="M1.5 1.5L11.5 7.5L1.5 13.5V1.5Z"
+                      fill="#1B3252"
+                      stroke="#1B3252"
+                      stroke-width="1"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                Ver vídeo
+              </button>
+            </div>
+          </div>
+
+          <!-- Stats bar -->
+          <div class="hero__stats" aria-label="Cifras destacadas">
+
+            <!-- Stat: Special Treatment -->
+            <div class="stat">
+              <div class="stat__icon" aria-hidden="true">
+                <!-- Face / spa treatment icon -->
+                <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="17" cy="17" r="13" stroke="#2A8A78" stroke-width="1.5" />
+                  <circle cx="12.5" cy="15.5" r="1.5" fill="#2A8A78" />
+                  <circle cx="21.5" cy="15.5" r="1.5" fill="#2A8A78" />
+                  <path
+                    d="M12 20.5c1.5 2.5 8.5 2.5 10 0"
+                    stroke="#2A8A78"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M11 10C13 7.5 21 7.5 23 10"
+                    stroke="#2A8A78"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M17 4.5V6.5M17 27.5V29.5M4.5 17H6.5M27.5 17H29.5"
+                    stroke="#2A8A78"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <span class="stat__number">15+</span>
+              <span class="stat__label">Tratamientos<br />Especiales</span>
+            </div>
+
+            <!-- Stat: Professional Therapist -->
+            <div class="stat">
+              <div class="stat__icon" aria-hidden="true">
+                <!-- Person / therapist icon -->
+                <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="17" cy="10" r="5.5" stroke="#2A8A78" stroke-width="1.5" />
+                  <path
+                    d="M6 30c0-6.075 4.925-11 11-11s11 4.925 11 11"
+                    stroke="#2A8A78"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M13 22.5L14.5 26L17 23L19.5 26L21 22.5"
+                    stroke="#2A8A78"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <span class="stat__number">25+</span>
+              <span class="stat__label">Terapeutas<br />Profesionales</span>
+            </div>
+
+            <!-- Stat: Herbal Cream Formula -->
+            <div class="stat">
+              <div class="stat__icon" aria-hidden="true">
+                <!-- Mortar & pestle / herbal icon -->
+                <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <ellipse cx="17" cy="25" rx="9.5" ry="3.5" stroke="#2A8A78" stroke-width="1.5" />
+                  <path
+                    d="M7.5 25V21.5c0-5.247 4.253-9.5 9.5-9.5s9.5 4.253 9.5 9.5V25"
+                    stroke="#2A8A78"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M17 12c-1.2-4.2 3.2-7.8 7.8-6.8"
+                    stroke="#2A8A78"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M17 15.5c1.2-2 3.8-2.5 5.5-1.2"
+                    stroke="#2A8A78"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <span class="stat__number">100%</span>
+              <span class="stat__label">Fórmula de<br />Crema Herbal</span>
+            </div>
+
+          </div><!-- /hero__stats -->
+        </div><!-- /hero__left -->
+
+        <!-- ── Right column ────────────────────────────────────────── -->
+        <div class="hero__right">
+
+          <!-- Decorative circle -->
+          <div class="hero__deco-circle" aria-hidden="true"></div>
+
+          <!-- Model photograph -->
+          <figure class="hero__figure">
+            
+            <img
+              class="hero__image"
+              src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=650&q=85"
+              alt="Una mujer con piel sana y radiante que representa los tratamientos del spa GlowQueen"
+            />
+          </figure>
+
+          <!-- Testimonial cards -->
+          <aside class="hero__testimonials" aria-label="Testimonios de clientes">
+
+            <!-- Card 1: Sophia Princeton -->
+            <article class="testimonial testimonial--1">
+              <div class="testimonial__icon" aria-hidden="true">
+                <svg width="22" height="16" viewBox="0 0 24 18" fill="none">
+                  <path
+                    d="M0 18V10.8C0 4.8 2.7 1.4 8 0L9.6 2.4C7 3.2 5.8 5.2 5.8 8H11V18H0ZM13 18V10.8C13 4.8 15.7 1.4 21 0L22.6 2.4C20 3.2 18.8 5.2 18.8 8H24V18H13Z"
+                    fill="#4DB6A4"
+                  />
+                </svg>
+              </div>
+              <p class="testimonial__text">
+                Tengo un horario fijo para mis tratamientos en GlowQueen, me han dado el mejor
+                servicio y tratamiento para mantener la belleza y la salud de mi piel
+              </p>
+              <strong class="testimonial__author">Sophia Princeton</strong>
+            </article>
+
+            <!-- Card 2: Tamara Jules -->
+            <article class="testimonial testimonial--2">
+              <div class="testimonial__icon" aria-hidden="true">
+                <svg width="20" height="14" viewBox="0 0 24 18" fill="none">
+                  <path
+                    d="M0 18V10.8C0 4.8 2.7 1.4 8 0L9.6 2.4C7 3.2 5.8 5.2 5.8 8H11V18H0ZM13 18V10.8C13 4.8 15.7 1.4 21 0L22.6 2.4C20 3.2 18.8 5.2 18.8 8H24V18H13Z"
+                    fill="#4DB6A4"
+                  />
+                </svg>
+              </div>
+              <p class="testimonial__text">
+                Durante años me costó encontrar el lugar adecuado para el cuidado de mi piel con
+                su condición tan complicada, menos mal que descubrí GlowQueen para tratarla
+              </p>
+              <strong class="testimonial__author">Tamara Jules</strong>
+            </article>
+
+          </aside>
+        </div><!-- /hero__right -->
+
+      </section>
+    </main>
+
+  </body>
+</html>
