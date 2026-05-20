@@ -1,0 +1,254 @@
+// ─── Hero Section ─────────────────────────────────────────────────────────────
+
+.hero {
+  display: flex;
+  min-height: calc(100vh - #{$navbar-height});
+
+  // ══ Left column (cream) ═══════════════════════════════════════════════════
+  &__left {
+    flex: 0 0 57%;
+    background-color: $color-cream-bg;
+    padding: 72px $h-padding 52px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  // ── Content block ─────────────────────────────────────────────────────────
+  &__content {
+    max-width: 540px;
+  }
+
+  &__title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: $color-navy;
+    line-height: 1.18;
+    letter-spacing: -0.6px;
+    margin-bottom: 22px;
+  }
+
+  &__subtitle {
+    font-size: 0.915rem;
+    color: $color-text-body;
+    line-height: 1.75;
+    max-width: 468px;
+    margin-bottom: 38px;
+  }
+
+  // ── CTA row ───────────────────────────────────────────────────────────────
+  &__cta {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+  }
+
+  // ── Stats bar ─────────────────────────────────────────────────────────────
+  &__stats {
+    background-color: $color-white;
+    border-radius: $radius-card;
+    padding: 26px 32px;
+    display: flex;
+    align-items: flex-start;
+    box-shadow: $shadow-card;
+    max-width: 510px;
+  }
+
+  // ══ Right column (teal) ═══════════════════════════════════════════════════
+  &__right {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    background-color: $color-mint-bg;
+  }
+
+  // Decorative circle behind the model
+  &__deco-circle {
+    position: absolute;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-42%);
+    width: 540px;
+    height: 540px;
+    border-radius: 50%;
+    background-color: rgba(#6bbfb2, 0.4);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  // ── Model photograph ──────────────────────────────────────────────────────
+  &__figure {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+  }
+
+  // ── Testimonial cards ─────────────────────────────────────────────────────
+  &__testimonials {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+    padding: 40px 22px 40px 10px;
+    width: 278px;
+  }
+}
+
+// ─── CTA Buttons ─────────────────────────────────────────────────────────────
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: $font-main;
+  font-weight: 600;
+  font-size: 0.915rem;
+  border-radius: $radius-pill;
+  cursor: pointer;
+  transition: all 0.25s ease;
+
+  // Book Now ──────────────────────────────────────────────────────────────────
+  &--book {
+    padding: 14px 34px;
+    background-color: $color-navy;
+    color: $color-white;
+
+    &:hover {
+      background-color: darken($color-navy, 6%);
+      box-shadow: $shadow-btn;
+      transform: translateY(-2px);
+    }
+
+    &:active {
+      transform: translateY(0);
+      box-shadow: none;
+    }
+  }
+
+  // Watch Video ───────────────────────────────────────────────────────────────
+  &--video {
+    padding: 0;
+    background: none;
+    color: $color-navy;
+    font-size: 0.9rem;
+    border: none;
+    gap: 14px;
+
+    &:hover .btn__play {
+      box-shadow: 0 8px 24px rgba($color-navy, 0.18);
+      transform: scale(1.08);
+    }
+  }
+
+  &__play {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: $color-white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba($color-navy, 0.12);
+    flex-shrink: 0;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+    svg {
+      margin-left: 3px; // optical centering of the play triangle
+    }
+  }
+}
+
+// ─── Stat items ───────────────────────────────────────────────────────────────
+
+.stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+  padding: 0 14px;
+
+  &:not(:last-child) {
+    border-right: 1px solid rgba($color-navy, 0.09);
+  }
+
+  &__icon {
+    width: 66px;
+    height: 66px;
+    border-radius: 50%;
+    background-color: rgba($color-teal, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+  }
+
+  &__number {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $color-navy;
+    line-height: 1;
+  }
+
+  &__label {
+    font-size: 0.73rem;
+    font-weight: 400;
+    color: $color-text-body;
+    line-height: 1.5;
+  }
+}
+
+// ─── Testimonial cards ────────────────────────────────────────────────────────
+
+.testimonial {
+  border-radius: $radius-sm;
+  padding: 18px 20px;
+  box-shadow: $shadow-card;
+
+  &__icon {
+    margin-bottom: 10px;
+  }
+
+  &__text {
+    font-size: 0.76rem;
+    font-weight: 400;
+    color: $color-text-body;
+    line-height: 1.65;
+    margin-bottom: 10px;
+  }
+
+  &__author {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: $color-teal;
+  }
+
+  // White card – Sophia Princeton (primary, more prominent)
+  &--1 {
+    background-color: rgba($color-white, 0.93);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  // Translucent card – Tamara Jules (secondary, slightly offset)
+  &--2 {
+    background-color: rgba($color-white, 0.78);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    margin-left: 16px;
+  }
+}
